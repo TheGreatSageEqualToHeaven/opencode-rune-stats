@@ -1,0 +1,6 @@
+#:schema ../plugin.schema.json
+id = "opencode-rune-stats"
+name = "OpenCode Rune Stats"
+version = "0.1.0"
+contract = "1.13"
+description = "Native Rune panel for cache-hit rate and model throughput."
